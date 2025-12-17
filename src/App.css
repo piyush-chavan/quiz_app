@@ -7,6 +7,89 @@
   pointer-events: none;
 }
 
+.question-style{
+  font-size: 1.8rem;
+  font-weight: 500;
+  text-align: start;
+}
+.options-style{
+  width: min(95%,600px);
+  font-size: 1.5rem;
+  font-weight: 400;
+  text-align: start;
+  /* margin-left: 30px; */
+}
+.options-style label{
+  margin-left: 10px;
+}
+.quiz-container{
+  width: min(600px,95%);
+  margin: 10px auto;
+  border: 2px solid black;
+  border-radius: 20px;
+  box-shadow: 0 0 5px palevioletred;
+  padding: 30px;
+}
+.settings-container{
+  font-size: 1.2rem;
+  width: min(600px,95%);
+  margin: 10px auto;
+  border: 2px solid black;
+  /* border: 2px solid rgba(121, 88, 37, 0.215); */
+  padding: 10px;
+  border-radius: 20px;
+  box-shadow: 0 0 5px black;
+}
+.foot-box{
+  font-size: 1.4rem;
+  font-weight: bold;
+  display: flex;
+  justify-content: space-evenly;
+  padding-top: 20px;
+}
+.notice-box{
+  font-size: 1.5rem;
+  padding: 20px;
+  border-radius: 20px;
+  box-shadow: 0 0 5px gray;
+  width: min(95%,600px);
+  height: fit-content;
+  background-color: white;
+  margin: 20px auto;
+}
+:root{
+  --spin2:60px;
+}
+.spin2{
+    width: var(--spin2);
+    height: var(--spin2);
+    display: flex;
+    flex-wrap: wrap;
+    padding: calc(var(--spin2)/10);
+    /* border: 2px solid black; */
+    animation-name: rotate;
+    animation-iteration-count: infinite;
+    animation-duration: 1.5s;
+    animation-timing-function: linear;
+    animation-delay:-0.5s;
+
+}
+.spin2_balls{
+    width: 40%;
+    height: 40%;
+    margin: 5%;
+    border-radius: 50%;
+    background-color:brown;
+}
+@keyframes rotate{
+    form{
+        transform: rotate(0deg);
+    }
+    to{
+        transform: rotate(360deg);
+    }
+}
+
 @media (prefers-reduced-motion: no-preference) {
   .App-logo {
     animation: App-logo-spin infinite 20s linear;
